@@ -1,0 +1,17 @@
+PCM Player
+Copyright 2026 satromi
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles the following third-party components. Their licenses
+and copyright notices are reproduced in THIRD-PARTY-NOTICES.md:
+
+  - minimp3 (single-header MP3 decoder, minimp3.h)
+      https://github.com/lieff/minimp3
+      Public domain (CC0 1.0 Universal).
+
+  - miniz (single-file ZIP/inflate library, miniz.c / miniz.h)
+      https://github.com/richgel999/miniz
+      MIT License. Copyright 2013-2014 RAD Game Tools and Valve Software;
+      Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC.
+      See miniz_LICENSE.
